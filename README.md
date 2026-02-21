@@ -25,7 +25,7 @@ This project is built specifically for Wealthfolio CSV import:
 
 1. Open `about:debugging#/runtime/this-firefox`
 2. Click **Load Temporary Add-on**
-3. Select `/Users/haozhu/Locals/Code/wealthfolio_ws_bridge/manifest.json`
+3. Select `manifest.json`
 4. Open Wealthsimple activity page and test export
 
 ## How It Works
